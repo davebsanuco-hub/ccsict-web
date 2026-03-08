@@ -1,0 +1,90 @@
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+.container{
+width:90%;
+margin:auto;
+}
+
+.navbar{
+background:#8b0000;
+padding:15px;
+}
+
+.navbar-content{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+.logo img{
+height:45px;
+}
+
+.hero{
+display:flex;
+gap:30px;
+align-items:center;
+margin-top:40px;
+}
+
+.hero img{
+width:450px;
+border-radius:15px;
+}
+
+.hero-text h1{
+color:#8b0000;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:10px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+border-radius:5px;
+}
+
+.card{
+border:1px solid #aaa;
+}
+
+.card-header{
+background:#8b0000;
+color:white;
+padding:10px;
+font-weight:bold;
+}
+
+.card-body{
+padding:15px;
+background:white;
+}
+
+.orgs{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+margin-top:30px;
+}
+
+.coming{
+text-align:center;
+margin-top:200px;
+font-size:30px;
+color:#999;
+}
